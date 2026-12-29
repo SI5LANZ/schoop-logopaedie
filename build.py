@@ -36,7 +36,7 @@ NAV=[('/','Start'),('/therapieangebot/','Therapieangebot'),('/ueber-uns/','Über
 
 def cta(h):
     return f'''<section class="sec"><div class="wrap"><div class="cta rv"><div><h2>{h}</h2><div class="row">{btn('/kontakt/','Kontakt aufnehmen','b3')}{plain(TELH,TEL,'b4','phone')}</div></div>
-{bubble('ulrike_chilly','Ulrike Schoop sitzt mit Therapiebegleithündin Chilly auf dem Boden des Behandlungsraums','bubimg',x=-60,y=-20,w=1120,h=747)}</div></div></section>'''
+{bubble('ulrike_chilly','Ulrike Schoop sitzt mit Therapiebegleithündin Chilly auf dem Boden des Behandlungsraums','bubimg',flip=True,x=0,y=0,w=1042,h=695)}</div></div></section>'''
 def page(path,title,desc,body,ct=None,robots=''):
     nav=''.join(f'<a href="{h}"{" aria-current=page" if h==path else ""}>{t}</a>' for h,t in NAV)
     o=f'''<!DOCTYPE html>
