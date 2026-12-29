@@ -1,0 +1,5 @@
+_preview/
+original/img/
+qa_*.py
+__pycache__/
+.DS_Store
